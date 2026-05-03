@@ -1,0 +1,16 @@
+# Core
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+
+# Volatility Modeling
+arch>=6.0.0
+scipy>=1.10.0
+
+# Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Testing
+pytest>=7.4.0
